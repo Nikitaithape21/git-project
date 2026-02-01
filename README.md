@@ -2,14 +2,6 @@
 
 A simple static website built using **HTML, CSS, and JavaScript**.
 
-## Project Structure
-
-static-website/
-├── index.html 
-├── style.css 
-├── script.js 
-├── requirements.txt 
-└── README.md 
 
 
 ## Clone the repository:
